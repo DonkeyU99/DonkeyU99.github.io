@@ -123,9 +123,9 @@ My research focuses on sequential decision-making, reinforcement learning, and r
 <div class="pub-item">
   <img class="pub-thumb" src="/assets/papers/qcp.png" alt="QCP">
   <div class="pub-body">
-    <div class="pub-title">[P2] Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling</div>
+    <div class="pub-title">[C3] Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling</div>
     <div class="pub-authors">Sinjae Kang, <strong>Dong Kyu Shin</strong>, Jaehong Kim, Kamin Lee, Hyoeun Kim, Kaixin Wang, Li Zhao, Seonghyeon Ye†, Kimin Lee†</div>
-    <div class="pub-venue">Under review / ArXiv Preprint, 2026</div>
+    <div class="pub-venue"><strong>ICLR</strong> 2027</div>
     <div class="pub-links">
       <a href="https://sinnnj.github.io/qcp/">project page</a>
       /
