@@ -136,21 +136,6 @@ My research focuses on sequential decision-making, reinforcement learning, and r
 </div>
 
 <div class="pub-item">
-  <img class="pub-thumb" src="/assets/papers/edith.png" alt="EDITH">
-  <div class="pub-body">
-    <div class="pub-title">[P1] EDITH: Hierarchical Policies from Verbal and Egocentric Human Signals for Natural Human–Robot Interaction</div>
-    <div class="pub-authors">Dongjun Lee*, Juheon Choi*, <strong>Dong Kyu Shin*</strong>, Sinjae Kang, Kimin Lee</div>
-    <div class="pub-venue">Under review / ArXiv Preprint, 2026</div>
-    <div class="pub-links">
-      <a href="https://project-edith.github.io">project page</a>
-      /
-      <a href="https://arxiv.org/abs/2606.10276">arXiv</a>
-    </div>
-    <p class="pub-teaser">A hierarchical policy framework that learns natural human–robot interaction from verbal and egocentric human signals, enabling robots to interpret spoken instructions and first-person visual cues for grounded, intuitive collaboration.</p>
-  </div>
-</div>
-
-<div class="pub-item">
   <img class="pub-thumb" src="/assets/papers/xvr.png" alt="XVR">
   <div class="pub-body">
     <div class="pub-title">[C2] Learning Multi-View Spatial Reasoning from Cross-View Relations</div>
@@ -179,6 +164,21 @@ My research focuses on sequential decision-making, reinforcement learning, and r
       <a href="https://github.com/swyoon/value-gradient-sampler">code</a>
     </div>
     <p class="pub-teaser">A diffusion sampler parameterized by invariant value functions, inducing equivariant gradient flows without equivariant architectures and combining RL training with efficient invariant networks for high-quality particle sampling.</p>
+  </div>
+</div>
+
+<div class="pub-item">
+  <img class="pub-thumb" src="/assets/papers/edith.png" alt="EDITH">
+  <div class="pub-body">
+    <div class="pub-title">[P1] EDITH: Hierarchical Policies from Verbal and Egocentric Human Signals for Natural Human–Robot Interaction</div>
+    <div class="pub-authors">Dongjun Lee*, Juheon Choi*, <strong>Dong Kyu Shin*</strong>, Sinjae Kang, Kimin Lee</div>
+    <div class="pub-venue">Under review / ArXiv Preprint, 2026</div>
+    <div class="pub-links">
+      <a href="https://project-edith.github.io">project page</a>
+      /
+      <a href="https://arxiv.org/abs/2606.10276">arXiv</a>
+    </div>
+    <p class="pub-teaser">A hierarchical policy framework that learns natural human–robot interaction from verbal and egocentric human signals, enabling robots to interpret spoken instructions and first-person visual cues for grounded, intuitive collaboration.</p>
   </div>
 </div>
 
